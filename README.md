@@ -1,5 +1,5 @@
 # AggieNova-UVHosts
-All the work I did for Dr. Peter Brown over the course of 2024-2025.
+All the work I did under Dr. Peter Brown over the course of 2024-2025.
 
 ## Kcorrections
 Kcorrections.ipynb - Reads in the photometry for a galaxy from 'FinalPhotUV.dat', pulls that galaxy's spectrum from Blast, computes the k values, subtracts k from observed photometry, and saves the final kcorrected values in 'KcorrectedFinalPhotUV.csv'
